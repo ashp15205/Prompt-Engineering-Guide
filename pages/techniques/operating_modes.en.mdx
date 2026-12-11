@@ -33,8 +33,9 @@ Instructions: Fix the alignment on the submit button in `header.tsx`.
 Constraint: Do NOT touch the state management logic. Return only the modified UI code.
 ```
 
-By explicitly declaring the `MAINTAINER` state, the agent's internal heuristic shifts from "generate new solutions" to "surgically patch existing structures," drastically reducing hallucination rates on legacy codebases.
+By explicitly declaring the `MAINTAINER` state, the agent's behavior shifts from generating new structures to surgically patching existing code, helping reduce out-of-scope changes on legacy codebases.
 
 ## Implementations and Frameworks
 
-An open-source implementation of Operating Mode Prompting for coding agents is Vibe Coding Essentials: https://github.com/ashp15205/vibe-coding-essentials, which provides the system prompts and anti-hallucination guardrails for these four modes across 9 major frameworks (React, Next.js, FastAPI, etc.).
+- **Vibe Coding Essentials:** https://github.com/ashp15205/vibe-coding-essentials — an open-source implementation providing system prompts and guardrails for these four modes across 9 frameworks (React, Next.js, FastAPI, etc.).
+- **Authority-Boundary Regression Reference:** [Current-Authority Reuse Kit](https://github.com/Nakagawa-master/nakagawa-theory-archive/blob/main/CURRENT_AUTHORITY_REUSE_KIT.md) — reference tests for separating declared/proposed mode state from runtime execution authority.
